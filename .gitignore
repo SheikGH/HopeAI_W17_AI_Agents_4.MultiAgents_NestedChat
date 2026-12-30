@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*-credentials.json
+*service-account*.json
+websiteleadchatgptapi-*.json
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.cache/
+*.log
+
+# Build / runtime artifacts
+bin/
+obj/
+tmp/
+.chroma/
+chroma.sqlite3
+
+# Agent-generated scratch code
+coding/tmp_code_*.py
+
+# Course originals
+Source/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
